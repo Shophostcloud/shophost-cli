@@ -1,0 +1,32 @@
+{
+  "name": "shophost",
+  "version": "0.4.0",
+  "description": "ShopHost CLI: deploy a Shopify app to ShopHost hosting. Used by the ShopHost plugin for Claude Code.",
+  "type": "module",
+  "bin": {
+    "shophost": "bin/shophost.mjs",
+    "shophost-gadget-export": "bin/export-gadget-data.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "shopify",
+    "hosting",
+    "deploy",
+    "shopify-app",
+    "shophost"
+  ],
+  "homepage": "https://github.com/shophostcloud/shophost-cli#readme",
+  "bugs": "https://github.com/shophostcloud/shophost-cli/issues",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shophostcloud/shophost-cli.git"
+  }
+}
